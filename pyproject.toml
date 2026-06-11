@@ -1,0 +1,17 @@
+[project]
+name = "jsp-il"
+version = "0.1.0"
+description = "Imitation learning for 10x10 Job Shop Scheduling from OR-Tools expert schedules"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch",
+    "numpy",
+    "ortools",
+    "pyyaml",
+    "tqdm",
+    "wandb",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

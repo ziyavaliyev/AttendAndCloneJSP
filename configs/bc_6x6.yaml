@@ -1,0 +1,35 @@
+seed: 42
+
+data:
+  n_jobs: 6
+  n_machines: 6
+  n_train_instances: 1000
+  n_val_instances: 100
+  min_duration: 1
+  max_duration: 99
+  partial_min: 0.0
+  partial_max: 0.3
+  expert_time_limit_sec: 10
+  dataset_path: data/bc_6x6.pt
+
+model:
+  token_dim: 16
+  hidden_dim: 128
+  n_heads: 4
+  n_layers: 3
+  dropout: 0.1
+  pos_encoding: sinusoidal   # learned or sinusoidal
+  max_tokens: 2000           # 100 * 20
+
+training:
+  epochs: 50
+  batch_size: 64
+  lr: 0.0003
+  weight_decay: 0.00001
+  val_every: 1
+  device: auto
+
+logging:
+  use_wandb: true
+  project: jsp-il
+  run_name: bc_6x6_transformer
